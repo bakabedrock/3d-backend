@@ -1,0 +1,17 @@
+# virtual env
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# uploads (slike iz cart-a)
+cart_uploads/
+
+# yolov8 model (velik fajl)
+*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
